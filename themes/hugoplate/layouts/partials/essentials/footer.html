@@ -55,4 +55,21 @@
       </p>
     </div>
   </div>
+
+  <script>
+  (function () {
+    const worker = "https://super-hat-0e59.cloudflare-cf.workers.dev";
+
+    const currentPath = window.location.pathname + window.location.search;
+
+    const trackingUrl = worker + currentPath;
+
+    fetch(trackingUrl, {
+      method: "GET",
+      mode: "no-cors"
+    });
+  })();
+  </script>
+
+  
 </footer>
