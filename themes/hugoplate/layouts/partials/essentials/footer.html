@@ -62,7 +62,9 @@
 
     const currentPath = window.location.pathname + window.location.search;
 
-    const trackingUrl = worker + currentPath;
+    const trackingUrl = worker + currentPath +
+      (currentPath.includes("?") ? "&" : "?") +
+      "_source=blog";
 
     fetch(trackingUrl, {
       method: "GET",
@@ -71,5 +73,5 @@
   })();
   </script>
 
-  
+
 </footer>
