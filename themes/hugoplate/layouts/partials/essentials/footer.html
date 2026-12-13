@@ -57,29 +57,33 @@
   </div>
 
 
-   
 <script>
 (function () {
   const worker = "https://super-hat-0e59.cloudflare-cf.workers.dev";
 
   const currentPath = window.location.pathname + window.location.search;
 
+  // Capture original referring website
+  const originalReferrer = document.referrer || "Direct";
+  const referrerParam = "&_referrer=" + encodeURIComponent(originalReferrer);
+
   // Handle LinkedIn share URLs
   if (window.location.pathname.includes("/share")) {
-    fetch(worker + "/share?_source=blog", {
+    fetch(worker + "/share?_source=blog" + referrerParam, {
       method: "GET",
       mode: "no-cors",
       keepalive: true
     });
 
-    //window.location.replace("/");
+    window.location.replace("/");
     return;
   }
 
-  // Original tracking logic (unchanged)
+  // Normal visitor tracking
   const trackingUrl = worker + currentPath +
     (currentPath.includes("?") ? "&" : "?") +
-    "_source=blog";
+    "_source=blog" +
+    referrerParam;
 
   fetch(trackingUrl, {
     method: "GET",
@@ -88,6 +92,7 @@
   });
 })();
 </script>
+
 
 
 
