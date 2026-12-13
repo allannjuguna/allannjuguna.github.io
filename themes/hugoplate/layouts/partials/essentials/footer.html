@@ -56,22 +56,40 @@
     </div>
   </div>
 
-  <script>
-  (function () {
-    const worker = "https://super-hat-0e59.cloudflare-cf.workers.dev";
 
-    const currentPath = window.location.pathname + window.location.search;
+   
+<script>
+(function () {
+  const worker = "https://super-hat-0e59.cloudflare-cf.workers.dev";
 
-    const trackingUrl = worker + currentPath +
-      (currentPath.includes("?") ? "&" : "?") +
-      "_source=blog";
+  const currentPath = window.location.pathname + window.location.search;
 
-    fetch(trackingUrl, {
+  // Handle LinkedIn share URLs
+  if (window.location.pathname.includes("/share")) {
+    fetch(worker + "/share?_source=blog", {
       method: "GET",
-      mode: "no-cors"
+      mode: "no-cors",
+      keepalive: true
     });
-  })();
-  </script>
+
+    window.location.replace("/");
+    return;
+  }
+
+  // Original tracking logic (unchanged)
+  const trackingUrl = worker + currentPath +
+    (currentPath.includes("?") ? "&" : "?") +
+    "_source=blog";
+
+  fetch(trackingUrl, {
+    method: "GET",
+    mode: "no-cors",
+    keepalive: true
+  });
+})();
+</script>
+
+
 
 
 </footer>
