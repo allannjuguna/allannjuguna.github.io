@@ -37,6 +37,21 @@ A list of CVEs I've discovered and responsibly disclosed. Click any card for the
 
 
 
+  <a href="https://www.cve.org/CVERecord?id=CVE-2026-150780" class="cve-card" target="_blank" rel="noopener">
+    <div class="cve-badge cve-badge--crit">
+      <span class="cve-badge__year">2026</span>
+      <span class="cve-badge__label">CVE</span>
+    </div>
+    <div class="cve-body">
+      <h3 class="cve-title">Sandbox Escape to RCE via Prototype Pollution</h3>
+      <p class="cve-meta">Kroki (Kroki2Shell) <span class="cve-sep">•</span> CVE-2026-150780</p>
+      <p class="cve-source">MITRE / CVE.org</p>
+    </div>
+  </a>
+
+
+
+
   <a href="https://www.cve.org/CVERecord?id=CVE-2026-96751" class="cve-card" target="_blank" rel="noopener">
     <div class="cve-badge cve-badge--crit">
       <span class="cve-badge__year">2026</span>
@@ -46,6 +61,32 @@ A list of CVEs I've discovered and responsibly disclosed. Click any card for the
       <h3 class="cve-title">PmTicket Unauthenticated SQL Injection via setSync</h3>
       <p class="cve-meta">PMTicket <span class="cve-sep">•</span> CVE-2026-96751</p>
       <p class="cve-source">MITRE / CVE.org</p>
+    </div>
+  </a>
+
+
+
+<a href="https://github.com/SuiteCRM/SuiteCRM-Core/security/advisories/ghsa-gvxp-j8mw-g68f" class="cve-card" target="_blank" rel="noopener">
+    <div class="cve-badge cve-badge--crit">
+      <span class="cve-badge__year">2026</span>
+      <span class="cve-badge__label">CVE</span>
+    </div>
+    <div class="cve-body">
+      <h3 class="cve-title">Unauthenticated SQL Injection</h3>
+      <p class="cve-meta">SuiteCRM <span class="cve-sep">•</span> CVE-Pending</p>
+      <p class="cve-source">GitHub Advisory</p>
+    </div>
+  </a>
+
+  <a href="https://github.com/SuiteCRM/SuiteCRM/security/advisories/ghsa-xj5f-x4pj-j467" class="cve-card" target="_blank" rel="noopener">
+    <div class="cve-badge cve-badge--high">
+      <span class="cve-badge__year">2026</span>
+      <span class="cve-badge__label">CVE</span>
+    </div>
+    <div class="cve-body">
+      <h3 class="cve-title">Unauthenticated Cross-Site Scripting</h3>
+      <p class="cve-meta">SuiteCRM <span class="cve-sep">•</span> CVE-Pending</p>
+      <p class="cve-source">GitHub Advisory</p>
     </div>
   </a>
 

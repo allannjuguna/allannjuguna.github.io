@@ -45,7 +45,31 @@ banner:
           </tr>
         </thead>
         <tbody>
-            <tr>
+          <tr>
+            <td class="cve-table__cve"><a href="https://www.cve.org/CVERecord?id=CVE-2026-150780" target="_blank" rel="noopener">CVE-2026-150780</a></td>
+            <td class="cve-table__year">2026</td>
+            <td><strong>Kroki (Kroki2Shell)</strong></td>
+            <td class="cve-table__title">Sandbox Escape to RCE via Prototype Pollution</td>
+            <td><span class="sev sev--crit">Critical</span></td>
+            <td class="cve-table__source"><a href="https://www.cve.org/CVERecord?id=CVE-2026-150780" target="_blank" rel="noopener">MITRE <span aria-hidden="true">&rarr;</span></a></td>
+          </tr> 
+          <tr>
+            <td class="cve-table__cve"><a href="https://github.com/SuiteCRM/SuiteCRM-Core/security/advisories/ghsa-gvxp-j8mw-g68f" target="_blank" rel="noopener">CVE-Pending</a></td>
+            <td class="cve-table__year">2026</td>
+            <td><strong>SuiteCRM</strong></td>
+            <td class="cve-table__title">Unauthenticated SQL Injection</td>
+            <td><span class="sev sev--crit">Critical</span></td>
+            <td class="cve-table__source"><a href="https://github.com/SuiteCRM/SuiteCRM-Core/security/advisories/ghsa-gvxp-j8mw-g68f" target="_blank" rel="noopener">GitHub <span aria-hidden="true">&rarr;</span></a></td>
+          </tr>
+          <tr>
+            <td class="cve-table__cve"><a href="https://github.com/SuiteCRM/SuiteCRM/security/advisories/ghsa-xj5f-x4pj-j467" target="_blank" rel="noopener">CVE-Pending</a></td>
+            <td class="cve-table__year">2026</td>
+            <td><strong>SuiteCRM</strong></td>
+            <td class="cve-table__title">Unauthenticated Cross-Site Scripting</td>
+            <td><span class="sev sev--high">High</span></td>
+            <td class="cve-table__source"><a href="https://github.com/SuiteCRM/SuiteCRM/security/advisories/ghsa-xj5f-x4pj-j467" target="_blank" rel="noopener">GitHub <span aria-hidden="true">&rarr;</span></a></td>
+          </tr>
+          <tr>
             <td class="cve-table__cve"><a href="/blog/flb_music/flb_music_player/" target="_blank" rel="noopener">CVE-2026-101036</a></td>
             <td class="cve-table__year">2026</td>
             <td><strong>FLB Music Player</strong></td>
@@ -53,14 +77,14 @@ banner:
             <td><span class="sev sev--med">Medium</span></td>
             <td class="cve-table__source"><a href="https://www.cve.org/CVERecord?id=CVE-2026-101036" target="_blank" rel="noopener">MITRE <span aria-hidden="true">&rarr;</span></a></td>
           </tr>
-          <tr>
+<!--           <tr>
             <td class="cve-table__cve"><a href="https://www.cve.org/CVERecord?id=CVE-2025-64488" target="_blank" rel="noopener">CVE-2025-64488</a></td>
             <td class="cve-table__year">2025</td>
             <td><strong>SuiteCRM</strong></td>
             <td class="cve-table__title">Authenticated SQL Injection</td>
             <td><span class="sev sev--high">High</span></td>
             <td class="cve-table__source"><a href="https://github.com/SuiteCRM/SuiteCRM/security/advisories/GHSA-5v53-v44q-ww2c" target="_blank" rel="noopener">GitHub <span aria-hidden="true">&rarr;</span></a></td>
-          </tr>
+          </tr> -->
           <tr>
             <td class="cve-table__cve"><a href="https://www.cve.org/CVERecord?id=CVE-2025-11135" target="_blank" rel="noopener">CVE-2025-11135</a></td>
             <td class="cve-table__year">2025</td>
@@ -77,14 +101,14 @@ banner:
             <td><span class="sev sev--med">Medium</span></td>
             <td class="cve-table__source"><a href="https://www.cve.org/CVERecord?id=CVE-2025-7886" target="_blank" rel="noopener">MITRE <span aria-hidden="true">&rarr;</span></a></td>
           </tr>
-          <tr>
+    <!--       <tr>
             <td class="cve-table__cve"><a href="https://www.cve.org/CVERecord?id=CVE-2024-10195" target="_blank" rel="noopener">CVE-2024-10195</a></td>
             <td class="cve-table__year">2024</td>
             <td><strong>Tecno 4G Router</strong></td>
             <td class="cve-table__title">SQL Injection</td>
             <td><span class="sev sev--med">Medium</span></td>
             <td class="cve-table__source"><a href="https://www.cve.org/CVERecord?id=CVE-2024-10195" target="_blank" rel="noopener">MITRE <span aria-hidden="true">&rarr;</span></a></td>
-          </tr>
+          </tr> -->
           <tr>
             <td class="cve-table__cve"><a href="https://www.cve.org/CVERecord?id=CVE-2023-6304" target="_blank" rel="noopener">CVE-2023-6304</a></td>
             <td class="cve-table__year">2023</td>
