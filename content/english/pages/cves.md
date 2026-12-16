@@ -50,6 +50,30 @@ A list of CVEs I've discovered and responsibly disclosed. Click any card for the
   </a>
 
 
+  <a href="https://www.cve.org/CVERecord?id=CVE-2026-154143" class="cve-card" target="_blank" rel="noopener">
+    <div class="cve-badge cve-badge--crit">
+      <span class="cve-badge__year">2026</span>
+      <span class="cve-badge__label">CVE</span>
+    </div>
+    <div class="cve-body">
+      <h3 class="cve-title">RCE and Privilege Escalation to Root via Proxy Extensions</h3>
+      <p class="cve-meta">HestiaCP <span class="cve-sep"></span> CVE-2026-154143</p>
+      <p class="cve-source">MITRE / CVE.org</p>
+    </div>
+  </a>
+
+  <a href="https://www.cve.org/CVERecord?id=CVE-2026-154146" class="cve-card" target="_blank" rel="noopener">
+    <div class="cve-badge cve-badge--crit">
+      <span class="cve-badge__year">2026</span>
+      <span class="cve-badge__label">CVE</span>
+    </div>
+    <div class="cve-body">
+      <h3 class="cve-title">RCE and Privilege Escalation to Root via Proxy Extensions</h3>
+      <p class="cve-meta">HestiaCP <span class="cve-sep"></span> CVE-2026-154146</p>
+      <p class="cve-source">MITRE / CVE.org</p>
+    </div>
+  </a>
+
 
 
   <a href="https://www.cve.org/CVERecord?id=CVE-2026-96751" class="cve-card" target="_blank" rel="noopener">

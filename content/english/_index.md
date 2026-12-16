@@ -54,6 +54,22 @@ banner:
             <td class="cve-table__source"><a href="https://www.cve.org/CVERecord?id=CVE-2026-150780" target="_blank" rel="noopener">MITRE <span aria-hidden="true">&rarr;</span></a></td>
           </tr> 
           <tr>
+            <td class="cve-table__cve"><a href="https://www.cve.org/CVERecord?id=CVE-2026-154143" target="_blank" rel="noopener">CVE-2026-154143</a></td>
+            <td class="cve-table__year">2026</td>
+            <td><strong>HestiaCP</strong></td>
+            <td class="cve-table__title">RCE and Privilege Escalation to Root via Proxy Extensions</td>
+            <td><span class="sev sev--crit">Critical</span></td>
+            <td class="cve-table__source"><a href="https://github.com/hestiacp/hestiacp/security/advisories/GHSA-q3m6-6pq7-2vgr" target="_blank" rel="noopener">Github <span aria-hidden="true">&rarr;</span></a></td>
+          </tr> 
+          <tr>
+            <td class="cve-table__cve"><a href="https://www.cve.org/CVERecord?id=CVE-2026-154146" target="_blank" rel="noopener">CVE-2026-154146</a></td>
+            <td class="cve-table__year">2026</td>
+            <td><strong>HestiaCP</strong></td>
+            <td class="cve-table__title">RCE and Privilege Escalation to Root via Custom Document</td>
+            <td><span class="sev sev--crit">Critical</span></td>
+            <td class="cve-table__source"><a href="https://github.com/hestiacp/hestiacp/security/advisories/GHSA-whvg-4fmh-9rxg" target="_blank" rel="noopener">Github <span aria-hidden="true">&rarr;</span></a></td>
+          </tr> 
+          <tr>
             <td class="cve-table__cve"><a href="https://github.com/SuiteCRM/SuiteCRM-Core/security/advisories/ghsa-gvxp-j8mw-g68f" target="_blank" rel="noopener">CVE-Pending</a></td>
             <td class="cve-table__year">2026</td>
             <td><strong>SuiteCRM</strong></td>
